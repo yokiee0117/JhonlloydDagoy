@@ -4,7 +4,7 @@
 **Course project:** IT 110 Final Project
 
 - **Repository:** https://github.com/your-username/your-repo-name
-- **Live site:** https://your-username.github.io/your-repo-name/
+- **Live site:** https://yokiee0117.github.io/JhonlloydDagoy/
 
 ## Description
 
