@@ -48,27 +48,15 @@
   ],
   "projects": [
     {
-      "title": "Penetration Test of the Inventory & Sales Management System",
-      "category": "Security",
-      "year": "2026",
-      "description": "A vulnerability assessment and penetration test of my own Node.js, Express and MongoDB application. I ran it in an isolated local environment, followed the OWASP Web Security Testing Guide, and wrote the full report as my IT107 final project.",
-      "image": "images/project1.jpg",
-      "imageAlt": "Cover graphic for the penetration test report showing 7 findings: 2 critical, 2 high, 2 moderate and 1 low",
-      "technologies": ["curl", "Bash", "MongoDB Shell", "Firefox DevTools", "Kali Linux", "OWASP WSTG"],
-      "link": "https://github.com/yokiee0117/Penetration-Test-of-the-Inventory-Sales-Management-System",
-      "highlights": [
-        "Found that every self-registered account received the admin role by default.",
-        "Showed that roles were never enforced: an account set to auditor still deleted a product.",
-        "Demonstrated stored XSS that read a logged-in user's session token from localStorage.",
-        "Wrote fixes for each finding, grouped into short-, medium- and long-term plans."
-      ],
-      "findings": [
-        { "severity": "Critical", "count": 2 },
-        { "severity": "High", "count": 2 },
-        { "severity": "Moderate", "count": 2 },
-        { "severity": "Low", "count": 1 }
-      ]
-    },
+  "title": "My New Project",
+  "category": "Web development",
+  "year": "2026",
+  "description": "Added live during the demo.",
+  "image": "images/project3.jpg",
+  "imageAlt": "Cover graphic for my new project",
+  "technologies": ["HTML5", "CSS3", "JavaScript"],
+  "link": "https://your-username.github.io/your-repo-name/"
+}},
     {
       "title": "Inventory & Sales Management System",
       "category": "Web development",
