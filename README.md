@@ -3,7 +3,7 @@
 **Author:** Jhon Lloyd S. Dagoy, Section DTLM1, Caraga State University
 **Course project:** IT 110 Final Project
 
-- **Repository:** https://github.com/your-username/your-repo-name
+- **Repository:** https://github.com/yokiee0117/JhonlloydDagoy
 - **Live site:** https://yokiee0117.github.io/JhonlloydDagoy/
 
 ## Description
