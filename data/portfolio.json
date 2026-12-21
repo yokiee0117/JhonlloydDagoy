@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "title": "Jhon Lloyd S. Dagoy | Portfolio",
+    "description": "Portfolio of Jhon Lloyd S. Dagoy, an IT student who builds web systems and tests their security."
+  },
+  "navigation": [
+    { "id": "about", "label": "About", "blurb": "Who I am and how I work" },
+    { "id": "skills", "label": "Skills", "blurb": "What I build with and test with" },
+    { "id": "projects", "label": "Projects", "blurb": "My work, including a pen test of my own app" },
+    { "id": "education", "label": "Education", "blurb": "Where I study" },
+    { "id": "contact", "label": "Contact", "blurb": "How to reach me" }
+  ],
+  "personalInfo": {
+    "name": "Jhon Lloyd S. Dagoy",
+    "role": "IT student, web development and application security",
+    "tagline": "I build small web systems, then try to break them.",
+    "summary": "I'm an Information Technology student at Caraga State University. I write Node.js and JavaScript applications and test them the way an attacker would, then document what I find and how to fix it.",
+    "photo": "images/profile.jpg",
+    "photoAlt": "Portrait of Jhon Lloyd S. Dagoy in a gray graduation gown with a red sash",
+    "email": "jhonlloyddagoy@gmail.com",
+    "cta": { "label": "View my projects", "target": "#projects" }
+  },
+  "about": {
+    "intro": "I'm an Information Technology student at Caraga State University who enjoys building web applications and checking how well they hold up against misuse.",
+    "background": "I build the full path of a small web app: a REST API, a MongoDB database, and a plain JavaScript frontend. For my IT107 final project I ran a penetration test against my own Inventory & Sales Management System and wrote up seven findings with fixes.",
+    "interests": [
+      "Web development",
+      "Application security",
+      "Penetration testing",
+      "REST API design",
+      "Technical writing"
+    ],
+    "goals": "I want to keep building web applications that are secure by design, and grow into work where I can both develop software and security-test it."
+  },
+  "skills": [
+    {
+      "category": "Build",
+      "items": ["JavaScript", "Node.js", "Express", "MongoDB", "Mongoose", "REST APIs", "JWT authentication", "HTML and CSS"]
+    },
+    {
+      "category": "Test",
+      "items": ["OWASP Web Security Testing Guide", "OWASP Top 10", "CVSS 3.1 scoring", "Manual source code review", "curl", "Bash scripting", "Firefox Developer Tools", "Kali Linux"]
+    },
+    {
+      "category": "Report",
+      "items": ["Vulnerability write-ups", "Proof-of-concept evidence", "Remediation planning"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Penetration Test of the Inventory & Sales Management System",
+      "category": "Security",
+      "year": "2026",
+      "description": "A vulnerability assessment and penetration test of my own Node.js, Express and MongoDB application. I ran it in an isolated local environment, followed the OWASP Web Security Testing Guide, and wrote the full report as my IT107 final project.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Cover graphic for the penetration test report showing 7 findings: 2 critical, 2 high, 2 moderate and 1 low",
+      "technologies": ["curl", "Bash", "MongoDB Shell", "Firefox DevTools", "Kali Linux", "OWASP WSTG"],
+      "link": "https://github.com/yokiee0117/Penetration-Test-of-the-Inventory-Sales-Management-System",
+      "highlights": [
+        "Found that every self-registered account received the admin role by default.",
+        "Showed that roles were never enforced: an account set to auditor still deleted a product.",
+        "Demonstrated stored XSS that read a logged-in user's session token from localStorage.",
+        "Wrote fixes for each finding, grouped into short-, medium- and long-term plans."
+      ],
+      "findings": [
+        { "severity": "Critical", "count": 2 },
+        { "severity": "High", "count": 2 },
+        { "severity": "Moderate", "count": 2 },
+        { "severity": "Low", "count": 1 }
+      ]
+    },
+    {
+      "title": "Inventory & Sales Management System",
+      "category": "Web development",
+      "year": "2026",
+      "description": "A web system for tracking products and recording sales. It has a REST API with login, a MongoDB database, and a frontend written in plain JavaScript.",
+      "image": "images/project2.jpg",
+      "imageAlt": "Cover graphic for the Inventory and Sales Management System listing its login, products and sales API routes",
+      "technologies": ["Node.js", "Express", "MongoDB", "Mongoose", "JWT", "Vanilla JavaScript"],
+      "link": "https://github.com/yokiee0117/Inventory-Sales-Management-System",
+      "highlights": [
+        "REST API with separate routes for authentication, products and sales.",
+        "Inventory view with totals for products, low stock, out of stock and stock value.",
+        "Three roles defined in the data model: admin, manager and auditor."
+      ]
+    },
+    {
+      "title": "JSON-Driven Personal Portfolio",
+      "category": "Web development",
+      "year": "2026",
+      "description": "This website. All of its content lives in one JSON file, and JavaScript fetches it and builds every section, so adding a project or skill only means editing the JSON.",
+      "image": "images/project3.jpg",
+      "imageAlt": "Cover graphic showing the flow from portfolio.json through fetch to the page",
+      "technologies": ["HTML5", "CSS3", "JavaScript", "JSON", "GitHub Pages"],
+      "link": "https://github.com/yokiee0117/JhonlloydDagoy",
+      "highlights": [
+        "Content loaded with fetch() and rendered with DOM methods, never innerHTML.",
+        "Dark and light mode, project filter, mobile menu and keyboard navigation."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "years": "2023 to present",
+      "description": "Bachelor of Science & Information Technology"
+    }
+  ],
+  "contact": {
+    "intro": "Open to questions about my projects, internships and collaborations."
+  },
+  "socialLinks": [
+    { "label": "GitHub", "url": "https://github.com/yokiee0117" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/jhon-lloyd-dagoy-5100ab386/" }
+  ]
+}

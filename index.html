@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <meta name="description" content="Personal portfolio">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-scene="home">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" id="brand" href="#home"></a>
+    <div class="controls">
+      <button class="toolbar-button" id="theme-toggle" type="button">Dark mode</button>
+      <button class="toolbar-button menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    </div>
+    <nav id="site-nav" aria-label="Main">
+      <ul id="nav-list"></ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <p class="status" id="loading" role="status">Loading portfolio...</p>
+
+    <section id="home" class="scene" data-scene="home" aria-label="Home" hidden>
+      <div class="hero has-photo">
+        <article class="hero-text" data-label="whoami">
+          <h1 id="hero-name" tabindex="-1"></h1>
+          <p class="role" id="hero-role"></p>
+          <p class="tagline" id="hero-tagline"></p>
+          <p class="summary" id="hero-summary"></p>
+          <a class="cta" id="hero-cta" href="#projects"></a>
+        </article>
+        <figure class="portrait-panel" data-label="profile.jpg">
+          <img class="portrait" id="hero-photo" alt="" width="288" height="288">
+        </figure>
+      </div>
+      <div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker-track"></div></div>
+      <nav class="doors" aria-label="Portfolio sections">
+        <ul id="door-list"></ul>
+      </nav>
+    </section>
+
+    <section id="about" class="scene" data-scene="about" aria-labelledby="about-title" hidden>
+      <h2 id="about-title" tabindex="-1"></h2>
+      <div class="body" id="about-body"></div>
+      <nav class="pager" aria-label="Move between sections"></nav>
+    </section>
+
+    <section id="skills" class="scene" data-scene="skills" aria-labelledby="skills-title" hidden>
+      <h2 id="skills-title" tabindex="-1"></h2>
+      <div class="body" id="skills-body"></div>
+      <nav class="pager" aria-label="Move between sections"></nav>
+    </section>
+
+    <section id="projects" class="scene" data-scene="projects" aria-labelledby="projects-title" hidden>
+      <h2 id="projects-title" tabindex="-1"></h2>
+      <div class="filters" id="project-filters" role="group" aria-label="Filter projects by category"></div>
+      <div class="body" id="projects-body"></div>
+      <nav class="pager" aria-label="Move between sections"></nav>
+    </section>
+
+    <section id="education" class="scene" data-scene="education" aria-labelledby="education-title" hidden>
+      <h2 id="education-title" tabindex="-1"></h2>
+      <div class="body" id="education-body"></div>
+      <nav class="pager" aria-label="Move between sections"></nav>
+    </section>
+
+    <section id="contact" class="scene" data-scene="contact" aria-labelledby="contact-title" hidden>
+      <h2 id="contact-title" tabindex="-1"></h2>
+      <div class="body" id="contact-body"></div>
+      <nav class="pager" aria-label="Move between sections"></nav>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer"><p id="footer-text"></p></footer>
+
+  <noscript><p class="status">This portfolio is built from a JSON file with JavaScript. Turn on JavaScript to see it.</p></noscript>
+</body>
+</html>
