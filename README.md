@@ -67,4 +67,4 @@ Mobile view:
 ## Acknowledgments
 
 - Fonts from Google Fonts.
-- I built this project with AI assistance (Claude, by Anthropic) and reviewed the code so that I can explain how it works.
+- I built this project with AI assistance Claude and reviewed the code so that I can explain how it works.
